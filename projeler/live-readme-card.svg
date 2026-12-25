@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 76" width="410" height="76" role="img" aria-label="live-readme-card: Discord profilini GitHub'da canlı gösterir">
+<style>div,span{box-sizing:border-box}.w{height:76px;display:flex;flex-direction:column;justify-content:center;gap:2px;white-space:nowrap;font-family:"gg sans","Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.u{display:flex;align-items:baseline;justify-content:space-between}.n{font-size:17px;line-height:24px;font-weight:700;color:#f3e9e6}.l{font-size:13px;font-weight:600;color:#e9b872}.l svg{margin-left:5px}
+.a{font-size:13px;line-height:20px;color:#b9b6b5;overflow:hidden;text-overflow:ellipsis}</style>
+<rect width="410" height="76" rx="10" fill="#1a1b1e"/>
+<svg x="12" y="12" width="52" height="52" viewBox="0 0 128 128"><circle cx="64" cy="64" r="64" fill="#e9b872"/><path d="M34 54 37 25l21 15h12l21-15 3 29c4 8 6 15 6 23 0 22-16 37-36 37S28 99 28 77c0-8 2-15 6-23Z" fill="#23262e"/><g fill="#e9b872"><circle cx="50" cy="74" r="6"/><circle cx="78" cy="74" r="6"/><path d="m59 86 5 5 5-5Z"/></g><circle cx="108" cy="108" r="24" fill="#1a1b1e"/><circle cx="108" cy="108" r="16" fill="#43a25a"/></svg>
+<foreignObject x="76" width="318" height="76"><div xmlns="http://www.w3.org/1999/xhtml" class="w">
+<div class="u"><span class="n">live-readme-card</span><span class="l">GitHub<svg xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 14 14" fill="none" stroke="#e9b872" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12 12 2M4 2h8v8"/></svg></span></div>
+<div class="a">Discord profilini GitHub'da canlı gösterir</div>
+</div></foreignObject>
+</svg>
