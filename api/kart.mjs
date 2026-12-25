@@ -4,7 +4,7 @@
 
 const ID = '467257762007482368';
 const CDN = 'https://cdn.discordapp.com';
-const ZEMIN = '#1a1b1e'; // README'deki panelin bg parametresiyle aynı olmalı
+const ZEMIN = '#1a1b1e'; // sarki.mjs'deki bg ile aynı olmalı
 // Rozet servisi yanıt vermezse kullanılır: Nitro Emerald, Server Booster (son seviye)
 const YEDEK_ROZETLER = ['11e2d339068b55d3a506cff34d3780f3', 'ec92202290b48d0879b7413d2dde3bab'];
 
