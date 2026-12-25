@@ -1,0 +1,35 @@
+name: Discord kartı
+
+on:
+  schedule:
+    - cron: '3-59/10 * * * *'
+  workflow_dispatch:
+  push:
+    paths: [kart.mjs, .github/workflows/kart.yml]
+
+permissions:
+  contents: write
+
+concurrency: kart
+
+jobs:
+  kart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: node kart.mjs out/discord.svg
+      # Kart, main'in geçmişini doldurmasın diye tek commit'lik "kart" dalında durur.
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          [ -f out/discord.svg ] || exit 0
+          if git fetch -q origin kart && git show FETCH_HEAD:discord.svg | cmp -s - out/discord.svg; then
+            echo "Değişiklik yok"
+            exit 0
+          fi
+          cd out
+          git init -q -b kart
+          git add discord.svg
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Discord kartı'
+          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" kart
