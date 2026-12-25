@@ -2,4 +2,4 @@
 
 ### Projeler
 
-[**KadroRota**](https://github.com/alikral7/KadroRota): KPSS puanına ve bölümüne uyan kamu kadrolarını ve açık personel ilanlarını gösterir. [kadrorota.app](https://kadrorota.app)
+<a href="https://kadrorota.app"><img src="projeler/kadrorota.svg" width="410" alt="KadroRota: KPSS puanına uyan kamu kadrolarını gösterir. kadrorota.app"></a>
