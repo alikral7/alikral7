@@ -80,8 +80,9 @@ export default async function handler(req, res) {
   }
   if (!sonKart) return res.status(503).send('Kart şu an hazırlanamıyor');
   res.setHeader('Content-Type', 'image/svg+xml; charset=utf-8');
-  // GitHub resmi saklamasın, Vercel art arda gelen ziyaretçilere 15 saniye aynı kartı versin.
-  res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+  // GitHub'ın önbelleği no-cache/no-store'u dinlemeyip resmi uzun süre tutuyor, süreyi açıkça vermek gerekiyor.
+  // Vercel de art arda gelen ziyaretçilere 15 saniye aynı kartı verir.
+  res.setHeader('Cache-Control', 'public, max-age=30, s-maxage=30');
   res.setHeader('Vercel-CDN-Cache-Control', 'max-age=15');
   res.status(200).send(sonKart);
 }
