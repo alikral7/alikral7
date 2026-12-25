@@ -1,5 +1,6 @@
 // Discord profil kartını SVG olarak üretir: node kart.mjs <çıktı.svg>
 // Durum ve isim Lanyard'dan, rozetler dcdn.dstn.to'dan, görseller Discord'dan gelir.
+// Alt kenarı düzdür: README'de hemen altına aynı renkteki (#3a0a10) canlı şarkı/oyun paneli yapışır.
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
 
@@ -40,13 +41,14 @@ async function card() {
   const mood = [status?.emoji && !status.emoji.id && status.emoji.name, status?.state].filter(Boolean).join(' ');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200" role="img" aria-label="Discord: ${esc(name)} (${esc(user.username)})">
-<defs><clipPath id="c"><rect width="800" height="200" rx="12"/></clipPath><clipPath id="a"><circle cx="110" cy="100" r="66"/></clipPath>
+<defs><clipPath id="c"><path d="M0 200V12A12 12 0 0 1 12 0H788A12 12 0 0 1 800 12V200Z"/></clipPath><clipPath id="a"><circle cx="110" cy="100" r="66"/></clipPath>
 <linearGradient id="g"><stop offset=".25" stop-color="#070405"/><stop offset="1" stop-color="#3a0a10"/></linearGradient></defs>
 <style>div,span{box-sizing:border-box}.w{height:200px;display:flex;flex-direction:column;justify-content:center;font-family:"gg sans","Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;color:#b9a5a3;white-space:nowrap}
 .n{font-size:42px;line-height:50px;font-weight:700;color:#f3e9e6}.u{display:flex;align-items:center;gap:12px;font-size:24px;line-height:44px;color:#f3e9e6}
 .b{display:flex;gap:6px;padding:5px 9px;border-radius:11px;background:#070405c7}.b img{width:32px;height:32px;display:block}.s{font-size:22px;line-height:34px;overflow:hidden;text-overflow:ellipsis}.s img{height:24px;vertical-align:-4px;margin-right:6px}</style>
 <g clip-path="url(#c)"><rect width="800" height="200" fill="url(#g)"/>
-${plateImg ? `<image href="${plateImg}" x="-267" width="1067" height="200" preserveAspectRatio="xMaxYMid slice"/>` : ''}</g>
+${plateImg ? `<image href="${plateImg}" x="-267" width="1067" height="200" preserveAspectRatio="xMaxYMid slice"/>` : ''}
+<path d="M0 187C150 172 290 176 430 187S690 203 800 184V201H0Z" fill="#3a0a10"/></g>
 <image href="${avatar}" x="44" y="34" width="132" height="132" clip-path="url(#a)"/>
 <g transform="translate(156 146)"><circle r="24" fill="#070405"/>${DOT[data.discord_status] ?? DOT.offline}</g>
 <foreignObject x="206" width="570" height="200"><div xmlns="http://www.w3.org/1999/xhtml" class="w">
