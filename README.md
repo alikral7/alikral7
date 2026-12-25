@@ -2,6 +2,4 @@
 
 ### Projeler
 
-<a href="https://kadrorota.app"><img src="https://raw.githubusercontent.com/alikral7/KadroRota/main/kapak.png" width="100%" alt="KadroRota: Puanın hangi kadroya yetiyor, haritada gör"></a>
-
-[**KadroRota**](https://github.com/alikral7/KadroRota): KPSS puanına ve bölümüne uyan kamu kadrolarını ve açık personel ilanlarını tek yerde gösteren ücretsiz site.
+[**KadroRota**](https://github.com/alikral7/KadroRota): KPSS puanına ve bölümüne uyan kamu kadrolarını ve açık personel ilanlarını gösterir. [kadrorota.app](https://kadrorota.app)
